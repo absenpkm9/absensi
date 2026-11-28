@@ -1,0 +1,30 @@
+{
+  "id": "./",
+  "name": "Absensi Puskesmas Way Jepara",
+  "short_name": "Absensi WJ",
+  "description": "Sistem Presensi Digital UPTD Puskesmas Way Jepara, Kab. Lampung Timur — Lisensi Resmi Arraihan Academy (SWK)",
+  "lang": "id",
+  "dir": "ltr",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "display_override": ["standalone", "minimal-ui"],
+  "orientation": "portrait-primary",
+  "background_color": "#f3f7ef",
+  "theme_color": "#0f7a3c",
+  "categories": ["productivity", "medical", "utilities"],
+  "icons": [
+    {
+      "src": "./logo.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "./logo.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}
